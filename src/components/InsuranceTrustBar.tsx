@@ -5,11 +5,15 @@ const INSURERS = [
   'La Segunda',
   'San Cristóbal',
   'Federación Patronal',
-  'Zurich Argentina',
-  'Seguros Rivadavia',
-  'Allianz',
+  'Zurich',
+  'Rivadavia',
+  'La Caja',
+  'El Norte',
+  'Triunfo',
   'Mercantil Andina',
-  'Mapfre',
+  'Coop',
+  'Mutual Patronal',
+  'Allianz',
 ]
 
 export const InsuranceTrustBar: React.FC = () => {

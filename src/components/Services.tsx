@@ -22,7 +22,7 @@ const SERVICES = [
     icon: ShieldCheck,
     title: 'Gestión con Seguros',
     badge: 'Presupuesto Oficial',
-    desc: 'Presupuestos oficiales para todas las compañías aseguradoras (La Segunda, San Cristóbal, Federación Patronal, Zurich, Rivadavia, Allianz, etc.).',
+    desc: 'Presupuestos oficiales para todas las compañías aseguradoras (La Segunda, San Cristóbal, Federación Patronal, Zurich, Rivadavia, La Caja, El Norte, Triunfo, Mercantil Andina, Coop, Mutual Patronal, etc.).',
     tag: 'Sin cargo de gestión',
     badgeColor: 'bg-[#3f7d4f] text-white',
   },
