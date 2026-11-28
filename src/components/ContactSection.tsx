@@ -88,8 +88,7 @@ export const ContactSection: React.FC = () => {
             </div>
             <div>
               <strong className="text-white block font-display text-sm uppercase tracking-wider">Horarios de Taller</strong>
-              <p className="text-sky-200 mt-1">Lunes a Viernes: 08:00 a 18:30 hs</p>
-              <p className="text-sky-200">Sábados: 08:30 a 13:00 hs</p>
+              <p className="text-sky-200 mt-1">Lunes a Viernes: 08:00 a 17:00 hs</p>
             </div>
           </div>
 
