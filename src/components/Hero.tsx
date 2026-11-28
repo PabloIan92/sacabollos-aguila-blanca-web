@@ -36,7 +36,7 @@ export const Hero: React.FC = () => {
 
           {/* Subtitle */}
           <p className="mt-5 text-base sm:text-lg text-slate-100 font-normal leading-relaxed max-w-2xl font-sans">
-            Desabollado artesanal de alta precisión para golpes de granizo, toques de estacionamiento y portazos. Devolvemos el metal a su estado de fábrica sin lijar ni repintar, manteniendo el 100% del valor venal de tu vehículo.
+            Desabollado artesanal de alta precisión para golpes de granizo, toques de estacionamiento y portazos. Devolvemos la chapa a su estado perfecto sin lijar ni masillar, cuidando al 100% el valor de reventa de tu auto.
           </p>
 
           {/* Key Trust Pillars */}
@@ -44,8 +44,8 @@ export const Hero: React.FC = () => {
             <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/10 border border-white/20 backdrop-blur-sm">
               <Shield className="w-5 h-5 text-[#ffd166] shrink-0" />
               <div>
-                <span className="block text-white font-bold leading-tight">Pintura 100% OEM</span>
-                <span className="text-[10px] text-sky-200 font-mono">Conserva el valor venal</span>
+                <span className="block text-white font-bold leading-tight">Pintura de Fábrica</span>
+                <span className="text-[10px] text-sky-200 font-mono">Conserva su valor de reventa</span>
               </div>
             </div>
             <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/10 border border-white/20 backdrop-blur-sm">
