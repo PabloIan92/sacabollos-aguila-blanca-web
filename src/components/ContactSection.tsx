@@ -1,5 +1,5 @@
 import React from 'react'
-import { MessageCircle, Clock, MapPin, ShieldCheck } from 'lucide-react'
+import { MessageCircle, Clock, MapPin, ShieldCheck, Instagram } from 'lucide-react'
 
 export const ContactSection: React.FC = () => {
   return (
@@ -68,7 +68,7 @@ export const ContactSection: React.FC = () => {
         </div>
 
         {/* Big Action Button */}
-        <div className="text-center mb-12 relative z-10">
+        <div className="text-center mb-12 relative z-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
             href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20les%20adjunto%20fotos%20del%20daño%20de%20mi%20auto%20para%20presupuestar."
             target="_blank"
@@ -77,6 +77,16 @@ export const ContactSection: React.FC = () => {
           >
             <MessageCircle className="w-5 h-5 sm:w-6 sm:h-6 fill-white" />
             <span>Enviar Fotos por WhatsApp Ahora</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/sacabollos_aguilablanca/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-display font-bold text-sm uppercase tracking-wider hover:text-[#ffd166] transition-all w-full sm:w-auto shadow-md"
+          >
+            <Instagram className="w-5 h-5 text-[#ffd166]" />
+            <span>Ver Trabajos en Instagram</span>
           </a>
         </div>
 

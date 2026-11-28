@@ -1,5 +1,5 @@
 import React from 'react'
-import { Shield, Lock, Scale, FileText } from 'lucide-react'
+import { Shield, Lock, Scale, FileText, Instagram } from 'lucide-react'
 import { LegalTab } from './LegalModal'
 
 interface FooterProps {
@@ -30,6 +30,16 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
 
           {/* Legal and Compliance Links */}
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-mono text-sky-200">
+            <a
+              href="https://www.instagram.com/sacabollos_aguilablanca/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#ffd166] hover:text-white transition-colors flex items-center gap-1.5 font-bold"
+            >
+              <Instagram className="w-3.5 h-3.5" />
+              <span>@sacabollos_aguilablanca</span>
+            </a>
+
             <button
               onClick={() => onOpenLegal('terminos')}
               className="hover:text-white transition-colors flex items-center gap-1.5 underline-offset-4 hover:underline"

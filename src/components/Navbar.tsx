@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { MessageCircle, Menu, X } from 'lucide-react'
+import { MessageCircle, Menu, X, Instagram } from 'lucide-react'
 
 export const Navbar: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -47,6 +47,16 @@ export const Navbar: React.FC = () => {
           {/* Action CTAs */}
           <div className="hidden sm:flex items-center gap-3">
             <a
+              href="https://www.instagram.com/sacabollos_aguilablanca/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram @sacabollos_aguilablanca"
+              className="p-2 text-sky-200 hover:text-[#ffd166] hover:bg-white/10 rounded-lg transition-colors flex items-center justify-center border border-white/10"
+              title="Seguinos en Instagram @sacabollos_aguilablanca"
+            >
+              <Instagram className="w-4 h-4" />
+            </a>
+            <a
               href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20cotizar%20un%20bollo%20de%20mi%20auto."
               target="_blank"
               rel="noopener noreferrer"
@@ -59,6 +69,15 @@ export const Navbar: React.FC = () => {
 
           {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center gap-2">
+            <a
+              href="https://www.instagram.com/sacabollos_aguilablanca/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram @sacabollos_aguilablanca"
+              className="p-2 text-sky-200 hover:text-white rounded-lg border border-white/10"
+            >
+              <Instagram className="w-4 h-4" />
+            </a>
             <a
               href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20cotizar%20un%20arreglo."
               target="_blank"
