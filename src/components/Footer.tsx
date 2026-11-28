@@ -34,9 +34,11 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
               href="https://www.instagram.com/sacabollos_aguilablanca/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[#ffd166] hover:text-white transition-colors flex items-center gap-1.5 font-bold"
+              className="text-pink-300 hover:text-white transition-colors flex items-center gap-1.5 font-bold"
             >
-              <Instagram className="w-3.5 h-3.5" />
+              <span className="p-1 rounded-md bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] inline-flex items-center justify-center text-white">
+                <Instagram className="w-3.5 h-3.5" />
+              </span>
               <span>@sacabollos_aguilablanca</span>
             </a>
 

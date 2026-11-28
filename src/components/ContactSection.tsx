@@ -83,9 +83,9 @@ export const ContactSection: React.FC = () => {
             href="https://www.instagram.com/sacabollos_aguilablanca/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-display font-bold text-sm uppercase tracking-wider hover:text-[#ffd166] transition-all w-full sm:w-auto shadow-md"
+            className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] hover:opacity-95 text-white font-display font-bold text-sm uppercase tracking-wider hover:scale-[1.02] transition-all w-full sm:w-auto shadow-md"
           >
-            <Instagram className="w-5 h-5 text-[#ffd166]" />
+            <Instagram className="w-5 h-5 text-white" />
             <span>Ver Trabajos en Instagram</span>
           </a>
         </div>

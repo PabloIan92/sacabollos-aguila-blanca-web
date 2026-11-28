@@ -51,10 +51,10 @@ export const Navbar: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram @sacabollos_aguilablanca"
-              className="p-2 text-sky-200 hover:text-[#ffd166] hover:bg-white/10 rounded-lg transition-colors flex items-center justify-center border border-white/10"
+              className="p-2 bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white hover:opacity-90 rounded-lg transition-transform hover:scale-105 flex items-center justify-center shadow-sm"
               title="Seguinos en Instagram @sacabollos_aguilablanca"
             >
-              <Instagram className="w-4 h-4" />
+              <Instagram className="w-4 h-4 text-white" />
             </a>
             <a
               href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20cotizar%20un%20bollo%20de%20mi%20auto."
@@ -74,9 +74,9 @@ export const Navbar: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram @sacabollos_aguilablanca"
-              className="p-2 text-sky-200 hover:text-white rounded-lg border border-white/10"
+              className="p-2 bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white hover:opacity-90 rounded-lg transition-transform hover:scale-105 shadow-sm"
             >
-              <Instagram className="w-4 h-4" />
+              <Instagram className="w-4 h-4 text-white" />
             </a>
             <a
               href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20cotizar%20un%20arreglo."
