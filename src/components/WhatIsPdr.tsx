@@ -14,8 +14,8 @@ export const WhatIsPdr: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden border-2 border-[#d3d9de] shadow-md group">
               <img
                 src="/images/pdr-process-lamp.jpg"
-                alt="Inspección de chapa y reflejo bajo luz lineal PDR en taller de sacabollos"
-                className="w-full h-[400px] object-cover group-hover:scale-105 transition-transform duration-700"
+                alt="Trabajo artesanal PDR con varilla desde el interior y lectura óptica lineal"
+                className="w-full h-[400px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#123a6b]/95 via-[#123a6b]/35 to-transparent" />
               
@@ -24,10 +24,10 @@ export const WhatIsPdr: React.FC = () => {
                   100% Artesanal • Sin Masilla
                 </span>
                 <p className="font-display text-xl font-bold uppercase leading-tight">
-                  Lámpara de Reflexión y Varillas Especiales
+                  Técnica PDR desde el Interior
                 </p>
                 <p className="text-xs text-sky-100 mt-1 font-sans">
-                  Trabajamos la memoria elástica de la chapa desde el interior con micropresión milimétrica.
+                  Acceso milimétrico por detrás del panel bajo luz lineal óptica, sin tocar ni raspar la superficie de la pintura original.
                 </p>
               </div>
             </div>
