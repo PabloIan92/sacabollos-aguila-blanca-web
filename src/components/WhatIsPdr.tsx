@@ -11,15 +11,17 @@ export const WhatIsPdr: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center relative z-10">
           {/* Authentic PDR Process Visual (5 cols) */}
           <div className="lg:col-span-5 relative">
-            <div className="relative rounded-2xl overflow-hidden border-2 border-[#d3d9de] shadow-md group">
-              <img
-                src="/images/pdr-process-lamp.jpg"
-                alt="Trabajo artesanal PDR con varilla desde el interior y lectura óptica lineal"
-                className="w-full h-[400px] object-cover object-center group-hover:scale-105 transition-transform duration-700"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#123a6b]/95 via-[#123a6b]/35 to-transparent" />
+            <div className="relative rounded-2xl overflow-hidden border-2 border-[#d3d9de] shadow-md group bg-[#123a6b]">
+              <div className="relative h-[280px] sm:h-[300px] overflow-hidden">
+                <img
+                  src="/images/pdr-process-lamp.jpg"
+                  alt="Trabajo artesanal PDR con varilla desde el interior y lectura óptica lineal"
+                  className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#123a6b] to-transparent" />
+              </div>
               
-              <div className="absolute bottom-5 left-5 right-5 text-white">
+              <div className="px-5 pb-5 pt-1 text-white bg-[#123a6b] relative z-10">
                 <span className="px-2.5 py-1 rounded bg-[#c0272d] text-white font-mono text-[10px] font-bold uppercase tracking-wider mb-2 inline-block shadow-sm">
                   100% Artesanal • Sin Masilla
                 </span>
