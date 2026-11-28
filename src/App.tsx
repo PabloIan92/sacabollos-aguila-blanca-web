@@ -44,7 +44,7 @@ export const App: React.FC = () => {
 
       {/* Floating WhatsApp Executive Badge for Desktop */}
       <a
-        href="https://wa.me/5491122334455?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20un%20presupuesto."
+        href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20un%20presupuesto."
         target="_blank"
         rel="noopener noreferrer"
         className="hidden sm:flex fixed bottom-6 right-6 z-50 px-4 py-3 rounded-xl btn-pdr-primary items-center gap-3 text-white"

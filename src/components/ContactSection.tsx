@@ -70,7 +70,7 @@ export const ContactSection: React.FC = () => {
         {/* Big Action Button */}
         <div className="text-center mb-12 relative z-10">
           <a
-            href="https://wa.me/5491122334455?text=Hola%20Águila%20Blanca,%20les%20adjunto%20fotos%20del%20daño%20de%20mi%20auto%20para%20presupuestar."
+            href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20les%20adjunto%20fotos%20del%20daño%20de%20mi%20auto%20para%20presupuestar."
             target="_blank"
             rel="noopener noreferrer"
             className="btn-pdr-primary inline-flex items-center justify-center gap-3 px-8 py-4.5 rounded-xl text-white font-display font-black text-base sm:text-lg uppercase tracking-wider group w-full sm:w-auto"

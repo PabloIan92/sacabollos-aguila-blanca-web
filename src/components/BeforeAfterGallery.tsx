@@ -170,7 +170,7 @@ export const BeforeAfterGallery: React.FC = () => {
             </div>
 
             <a
-              href={`https://wa.me/5491122334455?text=Hola%20Águila%20Blanca,%20vi%20el%20caso%20de%20la%20${encodeURIComponent(activeCase.vehicle)}%20y%20tengo%20un%20arreglo%20parecido.`}
+              href={`https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20vi%20el%20caso%20de%20la%20${encodeURIComponent(activeCase.vehicle)}%20y%20tengo%20un%20arreglo%20parecido.`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pdr-primary px-4 py-2.5 rounded-lg text-white font-display font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 w-full sm:w-auto"

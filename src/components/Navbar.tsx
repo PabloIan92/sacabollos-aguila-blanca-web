@@ -47,7 +47,7 @@ export const Navbar: React.FC = () => {
           {/* Action CTAs */}
           <div className="hidden sm:flex items-center gap-3">
             <a
-              href="https://wa.me/5491122334455?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20cotizar%20un%20bollo%20de%20mi%20auto."
+              href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20cotizar%20un%20bollo%20de%20mi%20auto."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pdr-primary px-4 py-2 text-xs font-display font-bold uppercase tracking-wider text-white rounded-lg flex items-center gap-2"
@@ -60,7 +60,7 @@ export const Navbar: React.FC = () => {
           {/* Mobile Menu Button */}
           <div className="flex md:hidden items-center gap-2">
             <a
-              href="https://wa.me/5491122334455?text=Hola%20Águila%20Blanca,%20quisiera%20cotizar%20un%20arreglo."
+              href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20cotizar%20un%20arreglo."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pdr-primary p-2 text-white rounded-lg"

@@ -65,7 +65,7 @@ Quisiera consultar presupuesto para una reparación artesanal PDR:
 
 📸 Te envío a continuación fotos del daño para que puedan darme un estimado preliminar. ¡Gracias!`
 
-    return `https://wa.me/5491122334455?text=${encodeURIComponent(message)}`
+    return `https://wa.me/5493402483083?text=${encodeURIComponent(message)}`
   }
 
   return (

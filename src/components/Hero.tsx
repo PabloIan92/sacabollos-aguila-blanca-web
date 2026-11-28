@@ -67,7 +67,7 @@ export const Hero: React.FC = () => {
           {/* High-Converting Action CTAs */}
           <div className="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
             <a
-              href="https://wa.me/5491122334455?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20de%20mi%20auto%20para%20un%20presupuesto."
+              href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20de%20mi%20auto%20para%20un%20presupuesto."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pdr-primary px-7 py-3.5 rounded-lg text-white font-display font-extrabold text-sm sm:text-base uppercase tracking-wider flex items-center justify-center gap-2.5 group"
