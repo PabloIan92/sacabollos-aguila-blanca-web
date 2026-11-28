@@ -150,10 +150,10 @@ export const LegalModal: React.FC<LegalModalProps> = ({
 
               <div>
                 <h4 className="font-display font-bold text-[#123a6b] uppercase text-sm mb-1.5">
-                  4. Garantía de Conformidad por Escrito
+                  4. Compromiso y Garantía de Calidad
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  Águila Blanca otorga garantía de conformidad técnica: si la chapa no recupera su geometría y acabado acordado conservando la pintura original, el cliente queda exento del cobro del servicio.
+                  Águila Blanca garantiza un servicio técnico de excelencia: devolvemos la geometría del panel respetando y preservando íntegramente la pintura y capas protectoras de fábrica.
                 </p>
               </div>
             </div>

@@ -129,10 +129,10 @@ export const PdrComparison: React.FC = () => {
             </div>
             <div>
               <h4 className="font-display text-lg sm:text-xl font-bold text-white uppercase tracking-wide">
-                Garantía Total de Conformidad
+                Compromiso y Garantía de Calidad
               </h4>
               <p className="text-xs sm:text-sm text-sky-100 mt-0.5">
-                Si el bollo no desaparece por completo bajo nuestras luces de inspección, no pagás absolutamente nada.
+                Restauramos las líneas originales de tu vehículo con control óptico riguroso y máxima precisión artesanal.
               </p>
             </div>
           </div>

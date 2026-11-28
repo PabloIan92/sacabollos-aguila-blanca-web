@@ -108,9 +108,9 @@ export const ContactSection: React.FC = () => {
               <ShieldCheck className="w-5 h-5" />
             </div>
             <div>
-              <strong className="text-white block font-display text-sm uppercase tracking-wider">Garantía de Conformidad</strong>
-              <p className="text-sky-200 mt-1">Compromiso de calidad por escrito</p>
-              <p className="text-emerald-300 font-semibold">Si no queda perfecto, no pagás el trabajo</p>
+              <strong className="text-white block font-display text-sm uppercase tracking-wider">Compromiso de Calidad</strong>
+              <p className="text-sky-200 mt-1">Acabado artesanal de máxima precisión</p>
+              <p className="text-emerald-300 font-semibold">Garantía de satisfacción y preservación original</p>
             </div>
           </div>
         </div>
