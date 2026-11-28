@@ -25,7 +25,7 @@ const GALLERY_CASES: BeforeAfterCase[] = [
   },
   {
     id: 'amarok',
-    title: 'Volkswagen Amarok V6 (Pacheco)',
+    title: 'Volkswagen Amarok V6',
     vehicle: 'Volkswagen Amarok V6 — Puerta y Nervadura',
     damage: 'Portazo profundo de estacionamiento sobre el nervio lateral de la chapa.',
     beforeImg: '/images/amarok-pdr-before.jpg',
