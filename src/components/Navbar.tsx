@@ -29,18 +29,24 @@ export const Navbar: React.FC = () => {
           </a>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider font-mono text-sky-100">
+          <nav className="hidden lg:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider font-mono text-sky-100">
             <a href="#que-es" className="hover:text-white transition-colors">
               ¿Qué es PDR?
             </a>
-            <a href="#servicios" className="hover:text-white transition-colors">
-              Qué Hacemos
+            <a href="#como-trabajamos" className="hover:text-white transition-colors">
+              El Oficio
+            </a>
+            <a href="#equipo-movil" className="hover:text-white transition-colors text-[#ffd166]">
+              Equipo Móvil
+            </a>
+            <a href="#aseguradoras" className="hover:text-white transition-colors">
+              Seguros
             </a>
             <a href="#galeria" className="hover:text-white transition-colors">
               Antes y Después
             </a>
             <a href="#contacto" className="hover:text-white transition-colors">
-              Contacto y Turnos
+              Contacto
             </a>
           </nav>
 
@@ -68,7 +74,7 @@ export const Navbar: React.FC = () => {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="flex md:hidden items-center gap-2">
+          <div className="flex lg:hidden items-center gap-2">
             <a
               href="https://www.instagram.com/sacabollos_aguilablanca/"
               target="_blank"
@@ -99,7 +105,7 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Dropdown Menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden border-t border-white/15 bg-[#123a6b]/98 px-4 py-4 space-y-3 font-mono text-xs">
+          <div className="lg:hidden border-t border-white/15 bg-[#123a6b]/98 px-4 py-4 space-y-3 font-mono text-xs">
             <div className="grid grid-cols-1 gap-2">
               <a
                 href="#que-es"
@@ -109,11 +115,25 @@ export const Navbar: React.FC = () => {
                 ¿Qué es Sacabollos (PDR)?
               </a>
               <a
-                href="#servicios"
+                href="#como-trabajamos"
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3 py-2 rounded hover:bg-white/10 text-white"
               >
-                Qué Hacemos
+                Cómo Trabajamos (Fotos de Proceso)
+              </a>
+              <a
+                href="#equipo-movil"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3 py-2 rounded bg-white/10 text-[#ffd166] font-bold"
+              >
+                Equipo Móvil Granizo (Cobertura Nacional)
+              </a>
+              <a
+                href="#aseguradoras"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3 py-2 rounded hover:bg-white/10 text-white"
+              >
+                Compañías de Seguros
               </a>
               <a
                 href="#galeria"
@@ -127,7 +147,7 @@ export const Navbar: React.FC = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3 py-2 rounded bg-white/15 text-[#ffd166] font-bold"
               >
-                Contacto y Dónde Estamos
+                Contacto y Diagnóstico WhatsApp
               </a>
             </div>
           </div>

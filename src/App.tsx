@@ -3,8 +3,11 @@ import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
 import { InsuranceTrustBar } from './components/InsuranceTrustBar'
 import { WhatIsPdr } from './components/WhatIsPdr'
+import { ProcessVisualGallery } from './components/ProcessVisualGallery'
+import { MobileSquadSection } from './components/MobileSquadSection'
 import { Services } from './components/Services'
 import { BeforeAfterGallery } from './components/BeforeAfterGallery'
+import { InsurancePartners } from './components/InsurancePartners'
 import { ContactSection } from './components/ContactSection'
 import { Footer } from './components/Footer'
 import { StickyBottomBar } from './components/StickyBottomBar'
@@ -28,8 +31,11 @@ export const App: React.FC = () => {
         <Hero />
         <InsuranceTrustBar />
         <WhatIsPdr />
+        <ProcessVisualGallery />
+        <MobileSquadSection />
         <Services />
         <BeforeAfterGallery />
+        <InsurancePartners />
         <ContactSection />
       </main>
 
