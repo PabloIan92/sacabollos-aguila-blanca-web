@@ -12,7 +12,7 @@ export const PdrComparison: React.FC = () => {
     {
       feature: 'Valor de Reventa del Vehículo',
       pdr: '0% desvalorización. Pasa la prueba del micrómetro de espesor en concesionarias.',
-      traditional: 'Pérdida de hasta un 15% al 20% del valor comercial al detectarse repintado.',
+      traditional: 'Pérdida de su valor comercial y de reventa al detectarse repintado.',
       pdrGood: true,
     },
     {

@@ -64,7 +64,7 @@ export const WhatIsPdr: React.FC = () => {
               <p className="font-semibold text-[#123a6b] mb-1 font-display uppercase tracking-wide">
                 El peligro de masillar y repintar en Argentina:
               </p>
-              Cualquier concesionaria o comprador hoy mide la chapa con micrómetro o perito de seguro. Si tu auto fue masillado y repintado, <span className="font-bold text-[#c0272d]">pierde automáticamente entre un 15% y 20% de su valor venal</span>, además de notar diferencias de color bajo el sol. Con el sacabollos artesanal, la pintura original no se toca y el valor de reventa se mantiene al 100%.
+              Cualquier concesionaria o comprador hoy mide la chapa con micrómetro o perito de seguro. Si tu auto fue masillado y repintado, <span className="font-bold text-[#c0272d]">pierde su valor de reventa</span>, además de notar diferencias de color bajo el sol. Con el sacabollos artesanal, la pintura original no se toca y el valor de reventa se mantiene al 100%.
             </div>
 
             {/* Side by side comparison */}
