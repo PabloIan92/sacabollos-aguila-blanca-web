@@ -23,7 +23,7 @@ export const PdrComparison: React.FC = () => {
     },
     {
       feature: 'Durabilidad y Estabilidad',
-      pdr: 'Garantía total de por vida. El metal conserva su memoria; el bollo no vuelve.',
+      pdr: 'Garantía de satisfacción. El metal recupera su forma original; el bollo no vuelve.',
       traditional: 'Riesgo con los años de cuarteaduras en la masilla o ampollas por humedad.',
       pdrGood: true,
     },

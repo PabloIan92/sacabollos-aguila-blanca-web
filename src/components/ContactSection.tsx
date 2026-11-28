@@ -107,9 +107,9 @@ export const ContactSection: React.FC = () => {
               <MapPin className="w-5 h-5" />
             </div>
             <div>
-              <strong className="text-white block font-display text-sm uppercase tracking-wider">Centro Técnico Especializado</strong>
-              <p className="text-sky-200 mt-1">Taller equipado con cabinas de luz lineal PDR</p>
-              <p className="text-sky-200">Peritaje visual en el acto sin turno previo</p>
+              <strong className="text-white block font-display text-sm uppercase tracking-wider">Atención y Presupuestos</strong>
+              <p className="text-sky-200 mt-1">Inspección óptica artesanal y evaluación en el acto</p>
+              <p className="text-sky-200">Asesoramiento personalizado sin turno previo</p>
             </div>
           </div>
 
