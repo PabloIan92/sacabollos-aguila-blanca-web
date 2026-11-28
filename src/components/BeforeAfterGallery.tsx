@@ -15,7 +15,7 @@ interface BeforeAfterCase {
 const GALLERY_CASES: BeforeAfterCase[] = [
   {
     id: 'hilux',
-    title: 'Toyota Hilux 4x4 (Zárate)',
+    title: 'Toyota Hilux 4x4',
     vehicle: 'Toyota Hilux 4x4 — Capot y Guardabarros',
     damage: 'Impactos múltiples de tormenta de granizo sobre la nervadura del capot original.',
     beforeImg: '/images/hilux-pdr-before.jpg',
