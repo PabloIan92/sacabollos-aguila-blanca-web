@@ -31,7 +31,7 @@ const GALLERY_CASES: BeforeAfterCase[] = [
     beforeImg: '/images/amarok-pdr-before.jpg',
     afterImg: '/images/amarok-pdr-after.jpg',
     time: '4 horas en el mismo día',
-    locationNote: 'Mismo vehículo: nervadura y reflejo recuperados 100% artesanal con pintura OEM.',
+    locationNote: 'Mismo vehículo: nervadura y reflejo recuperados 100% artesanal conservando la pintura original de fábrica.',
   },
 ]
 

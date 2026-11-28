@@ -135,7 +135,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   2. Validez de los Presupuestos Digitales
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  Los diagnósticos y presupuestos cotizados mediante fotos o videos enviados por WhatsApp tienen carácter estimativo preliminar. El presupuesto definitivo queda sujeto a la constatación presencial bajo pantalla de luz lineal en nuestro taller. La cotización tiene una vigencia de quince (15) días corridos desde su emisión.
+                  Los diagnósticos y presupuestos cotizados mediante fotos o videos enviados por WhatsApp tienen carácter estimativo preliminar. El presupuesto definitivo queda sujeto a la constatación presencial en nuestro taller. La cotización tiene una vigencia de quince (15) días corridos desde su emisión.
                 </p>
               </div>
 
@@ -144,7 +144,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   3. Paneles con Repintado Previo o Masilla
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  En caso de que el vehículo haya sido sometido con anterioridad a reparaciones tradicionales de chapa y pintura que incluyan masilla plástica o repintado no original (OEM), el técnico advertirá la condición al propietario previo al inicio del trabajo.
+                  En caso de que el vehículo haya sido sometido con anterioridad a reparaciones tradicionales de chapa y pintura que incluyan masilla plástica o repintado no original de fábrica, el técnico advertirá la condición al propietario previo al inicio del trabajo.
                 </p>
               </div>
 

@@ -5,7 +5,7 @@ export const PdrComparison: React.FC = () => {
   const comparisonRows = [
     {
       feature: 'Pintura y Barniz de Fábrica',
-      pdr: '100% intacta. Mantiene la cataforesis anticorrosiva y elasticidad OEM.',
+      pdr: '100% intacta. Mantiene la protección anticorrosiva y elasticidad original de fábrica.',
       traditional: 'Se lija, masilla y repinta. Pierde la textura y brillo de fábrica.',
       pdrGood: true,
     },
