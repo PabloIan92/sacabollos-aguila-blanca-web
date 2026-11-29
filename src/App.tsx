@@ -1,3 +1,4 @@
+import { WHATSAPP_URL } from './contact'
 import React, { useState } from 'react'
 import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
@@ -13,6 +14,7 @@ import { Footer } from './components/Footer'
 import { StickyBottomBar } from './components/StickyBottomBar'
 import { LegalModal, LegalTab } from './components/LegalModal'
 import { MessageCircle } from 'lucide-react'
+import { SeoFaq } from './components/SeoFaq'
 
 export const App: React.FC = () => {
   const [legalModalOpen, setLegalModalOpen] = useState(false)
@@ -36,6 +38,7 @@ export const App: React.FC = () => {
         <Services />
         <BeforeAfterGallery />
         <InsurancePartners />
+        <SeoFaq />
         <ContactSection />
       </main>
 
@@ -50,7 +53,7 @@ export const App: React.FC = () => {
 
       {/* Floating WhatsApp Executive Badge for Desktop */}
       <a
-        href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20un%20presupuesto."
+        href={`${WHATSAPP_URL}?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20para%20un%20presupuesto.`}
         target="_blank"
         rel="noopener noreferrer"
         className="hidden sm:flex fixed bottom-6 right-6 z-50 px-4 py-3 rounded-xl btn-pdr-primary items-center gap-3 text-white"

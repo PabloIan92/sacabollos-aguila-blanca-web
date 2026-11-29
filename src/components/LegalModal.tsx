@@ -153,7 +153,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   4. Compromiso y Garantía de Calidad
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  Águila Blanca garantiza un servicio técnico de excelencia: devolvemos la geometría del panel respetando y preservando íntegramente la pintura y capas protectoras de fábrica.
+                  La garantía sobre el trabajo realizado se entrega por escrito con el presupuesto definitivo. Su plazo y alcance se indican allí. No cubre daños nuevos ni defectos preexistentes de pintura; esto no limita los derechos reconocidos por la ley.
                 </p>
               </div>
             </div>
@@ -179,17 +179,17 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                 </p>
                 <ul className="text-xs text-[#475569] list-disc list-inside mt-2 space-y-1">
                   <li>Evaluar la viabilidad técnica del desabollado artesanal.</li>
-                  <li>Emitir el presupuesto oficial requerido por el titular o su compañía de seguros.</li>
+                  <li>Elaborar el presupuesto solicitado por el titular para presentar a su compañía de seguros.</li>
                   <li>Coordinar el turno y recepción de la unidad en taller.</li>
                 </ul>
               </div>
 
               <div>
                 <h4 className="font-display font-bold text-[#123a6b] uppercase text-sm mb-1.5">
-                  2. No Cesión a Terceros
+                  2. Destinatarios de los Datos
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  Águila Blanca bajo ninguna circunstancia comercializa, arrienda, cede ni divulga imágenes ni datos personales a terceros, bases publicitarias o empresas externas.
+                  No vendemos ni alquilamos datos personales. Podemos comunicarlos a tu aseguradora o productor a tu pedido para tramitar el siniestro, a autoridades fiscales cuando corresponda, y a proveedores de alojamiento, correo y mensajería que prestan servicios para el taller. Algunos proveedores pueden procesar datos fuera de Argentina. Para mostrar fotos del vehículo con fines comerciales solicitaremos autorización separada.
                 </p>
               </div>
 
@@ -198,7 +198,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   3. Derechos de Acceso, Rectificación y Supresión (ARCO)
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  El titular de los datos personales tiene la facultad de ejercer el derecho de acceso, rectificación, actualización y supresión de sus datos de forma gratuita conforme a lo establecido en el Art. 14 de la Ley 25.326, mediante solicitud enviada a nuestros canales oficiales.
+                  Podés solicitar acceso, rectificación, actualización o supresión de tus datos a [EMAIL DE PRIVACIDAD], acreditando tu identidad. Responderemos dentro de los plazos legales.
                 </p>
               </div>
             </div>
@@ -211,7 +211,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   Defensa de los Derechos del Consumidor (Ley 24.240)
                 </h4>
                 <p className="text-xs sm:text-sm text-[#334155]">
-                  Garantizamos el estricto cumplimiento de la <strong>Ley 24.240 de Defensa del Consumidor</strong> y el Código Civil y Comercial de la Nación Argentina en todas las contrataciones.
+                  Los consumidores pueden consultar sus derechos y presentar reclamos ante la autoridad competente.
                 </p>
               </div>
 
@@ -220,7 +220,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   1. Derecho a la Información Clara y Veraz (Art. 4)
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  El cliente recibe información previa completa sobre las características técnicas de la intervención, tiempo de entrega estimado, costo total final y condiciones de facturación oficial para presentar ante aseguradoras.
+                  El presupuesto definitivo informa las características técnicas de la intervención, el plazo estimado, el precio y las condiciones aplicables.
                 </p>
               </div>
 
@@ -238,7 +238,7 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                   3. Garantía Legal de Reparación
                 </h4>
                 <p className="text-xs text-[#475569]">
-                  Conforme a los Arts. 11 a 17 de la Ley 24.240, toda intervención cuenta con garantía legal sobre los trabajos realizados en la chapa del vehículo.
+                  La garantía del trabajo se informa por escrito en el presupuesto definitivo, con su plazo y alcance. Esto no limita los derechos que reconoce la Ley 24.240.
                 </p>
               </div>
             </div>
@@ -259,10 +259,10 @@ export const LegalModal: React.FC<LegalModalProps> = ({
                 <div className="p-3 rounded-lg bg-white border border-[#d3d9de]">
                   <div className="flex items-center gap-2 text-[#123a6b] font-bold font-mono mb-1">
                     <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                    <span>Cifrado TLS 1.3 / HTTPS</span>
+                    <span>Conexión HTTPS</span>
                   </div>
                   <p className="text-[#64748b]">
-                    Toda la navegación está protegida mediante certificados SSL/TLS con HSTS de alta seguridad y precarga de dominio.
+                    El sitio utiliza conexión HTTPS.
                   </p>
                 </div>
 

@@ -15,6 +15,9 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
           <div className="flex items-center gap-3">
             <img
               src="/assets/aguila-simbolo-transparente.png"
+              width="489"
+              height="253"
+              loading="lazy"
               alt="Águila Blanca"
               className="h-10 sm:h-12 w-auto object-contain shrink-0 filter drop-shadow"
             />
@@ -71,19 +74,25 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
               className="hover:text-white transition-colors flex items-center gap-1.5 underline-offset-4 hover:underline"
             >
               <Shield className="w-3.5 h-3.5 text-[#c0272d]" />
-              <span>Seguridad SSL</span>
+              <span>Conexión HTTPS</span>
             </button>
           </div>
         </div>
 
-        {/* Bottom Bar: Copyright & Cybersecurity notice */}
+        <div className="border-t border-white/10 pt-6 space-y-2 text-sky-100">
+          <p className="font-bold">Águila Blanca Sacabollos — [RAZON SOCIAL]</p>
+          <p>CUIT [CUIT] · [CONDICION IVA] · [DOMICILIO]</p>
+          <p>Contacto: +54 9 3402 48-3083</p>
+          <a href="https://www.argentina.gob.ar/servicio/iniciar-un-reclamo-ante-defensa-del-consumidor" target="_blank" rel="noopener noreferrer" className="underline hover:text-white">Defensa del Consumidor: iniciar un reclamo</a>
+        </div>
+        {/* Bottom Bar */}
         <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-sky-300 font-sans text-center sm:text-left">
           <p>
             © {new Date().getFullYear()} Águila Blanca Sacabollos. Todos los derechos reservados. Reparación artesanal sin masilla ni repintado.
           </p>
           <div className="flex items-center gap-2 font-mono text-[10px] text-sky-300/80">
             <span className="w-2 h-2 rounded-full bg-emerald-400" />
-            <span>Navegación Cifrada TLS 1.3 • Cumplimiento Normativo República Argentina</span>
+            <span>Conexión cifrada HTTPS</span>
           </div>
         </div>
       </div>
