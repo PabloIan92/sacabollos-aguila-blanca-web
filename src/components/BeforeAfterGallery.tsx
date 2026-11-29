@@ -1,4 +1,5 @@
 import React, { useState, useRef } from 'react'
+import { WHATSAPP_URL } from '../contact'
 import { MoveHorizontal, Sparkles, MessageCircle, ShieldCheck, Clock } from 'lucide-react'
 
 interface BeforeAfterCase {
@@ -10,6 +11,8 @@ interface BeforeAfterCase {
   afterImg: string
   time: string
   locationNote: string
+  width: number
+  height: number
 }
 
 const GALLERY_CASES: BeforeAfterCase[] = [
@@ -22,6 +25,8 @@ const GALLERY_CASES: BeforeAfterCase[] = [
     afterImg: '/images/hilux-pdr-after.jpg',
     time: '24 horas hábiles',
     locationNote: 'Mismo vehículo: la chapa recuperó su forma original sin lijar ni repintar el blanco de fábrica.',
+    width: 1376,
+    height: 768,
   },
   {
     id: 'amarok',
@@ -32,6 +37,8 @@ const GALLERY_CASES: BeforeAfterCase[] = [
     afterImg: '/images/amarok-pdr-after.jpg',
     time: '4 horas en el mismo día',
     locationNote: 'Mismo vehículo: nervadura y reflejo recuperados 100% artesanal conservando la pintura original de fábrica.',
+    width: 1280,
+    height: 720,
   },
 ]
 
@@ -68,10 +75,10 @@ export const BeforeAfterGallery: React.FC = () => {
       <div className="text-center max-w-3xl mx-auto mb-10">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#123a6b]/10 border border-[#123a6b]/20 text-xs font-mono font-bold uppercase tracking-wider text-[#123a6b] mb-3">
           <Sparkles className="w-3.5 h-3.5 text-[#c0272d]" />
-          <span>Evidencia Real • Mismo Vehículo</span>
+          <span>Comparación fotográfica</span>
         </div>
         <h2 className="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-[#123a6b]">
-          Casos Reales de <span className="text-[#c0272d]">Antes y Después</span>
+          Comparación de <span className="text-[#c0272d]">Antes y Después</span>
         </h2>
         <p className="mt-3 text-[#475569] text-base sm:text-lg font-sans">
           Deslizá el control hacia los lados para comprobar cómo se recupera la chapa del mismo vehículo sin tocar la pintura.
@@ -104,6 +111,18 @@ export const BeforeAfterGallery: React.FC = () => {
       <div className="max-w-4xl mx-auto bg-white rounded-3xl p-4 sm:p-7 border-2 border-[#d3d9de] shadow-ficha-lg">
         <div
           ref={containerRef}
+          role="slider"
+          tabIndex={0}
+          aria-label="Comparar fotografías antes y después"
+          aria-valuemin={5}
+          aria-valuemax={95}
+          aria-valuenow={sliderPosition}
+          onKeyDown={(event) => {
+            if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+              event.preventDefault()
+              setSliderPosition((value) => Math.max(5, Math.min(95, value + (event.key === 'ArrowRight' ? 5 : -5))))
+            }
+          }}
           onClick={handleClickContainer}
           onMouseDown={() => setIsDragging(true)}
           onMouseUp={() => setIsDragging(false)}
@@ -115,6 +134,9 @@ export const BeforeAfterGallery: React.FC = () => {
           {/* DESPUÉS (Background: Restored car) */}
           <img
             src={activeCase.afterImg}
+            width={activeCase.width}
+            height={activeCase.height}
+            loading="lazy"
             alt={`Mismo vehículo restaurado: ${activeCase.vehicle}`}
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -129,6 +151,9 @@ export const BeforeAfterGallery: React.FC = () => {
           >
             <img
               src={activeCase.beforeImg}
+              width={activeCase.width}
+              height={activeCase.height}
+              loading="lazy"
               alt={`Mismo vehículo con daño previo: ${activeCase.vehicle}`}
               className="absolute inset-0 w-full h-full object-cover"
             />
@@ -170,7 +195,7 @@ export const BeforeAfterGallery: React.FC = () => {
             </div>
 
             <a
-              href={`https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20vi%20el%20caso%20de%20la%20${encodeURIComponent(activeCase.vehicle)}%20y%20tengo%20un%20arreglo%20parecido.`}
+              href={`${WHATSAPP_URL}?text=Hola%20Águila%20Blanca,%20vi%20el%20caso%20de%20la%20${encodeURIComponent(activeCase.vehicle)}%20y%20tengo%20un%20arreglo%20parecido.`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pdr-primary px-4 py-2.5 rounded-lg text-white font-display font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 w-full sm:w-auto"

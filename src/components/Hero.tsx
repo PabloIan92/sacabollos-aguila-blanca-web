@@ -1,5 +1,6 @@
+import { WHATSAPP_URL } from '../contact'
 import React from 'react'
-import { CheckCircle2, ChevronRight, MessageCircle, Sparkles, Shield, Clock, Award, Star } from 'lucide-react'
+import { ChevronRight, MessageCircle, Sparkles, Shield, Clock, Award } from 'lucide-react'
 
 export const Hero: React.FC = () => {
   return (
@@ -10,6 +11,9 @@ export const Hero: React.FC = () => {
         <div className="absolute inset-0 z-0">
           <img
             src="/images/vw-amarok-v6.jpg"
+            width="4000"
+            height="2200"
+            fetchPriority="high"
             alt="Vehículo con chapa y pintura original de fábrica"
             className="w-full h-full object-cover object-right opacity-20 mix-blend-luminosity"
           />
@@ -36,7 +40,7 @@ export const Hero: React.FC = () => {
 
           {/* Subtitle */}
           <p className="mt-5 text-base sm:text-lg text-slate-100 font-normal leading-relaxed max-w-2xl font-sans">
-            Desabollado artesanal de alta precisión para golpes de granizo, toques de estacionamiento y portazos. Devolvemos la chapa a su estado perfecto sin lijar ni masillar, cuidando al 100% el valor de reventa de tu auto.
+            Desabollado artesanal para golpes de granizo, toques de estacionamiento y portazos. Buscamos conservar la pintura original de fábrica cuando el estado del panel lo permite.
           </p>
 
           {/* Key Trust Pillars */}
@@ -58,8 +62,8 @@ export const Hero: React.FC = () => {
             <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/10 border border-white/20 backdrop-blur-sm">
               <Award className="w-5 h-5 text-sky-200 shrink-0" />
               <div>
-                <span className="block text-white font-bold leading-tight">Cubre tu Seguro</span>
-                <span className="text-[10px] text-sky-200 font-mono">Presupuestos oficiales</span>
+                <span className="block text-white font-bold leading-tight">Consultá tu Seguro</span>
+                <span className="text-[10px] text-sky-200 font-mono">Presupuesto detallado</span>
               </div>
             </div>
           </div>
@@ -67,7 +71,7 @@ export const Hero: React.FC = () => {
           {/* High-Converting Action CTAs */}
           <div className="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
             <a
-              href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20de%20mi%20auto%20para%20un%20presupuesto."
+              href={`${WHATSAPP_URL}?text=Hola%20Águila%20Blanca,%20quisiera%20enviarles%20una%20foto%20de%20mi%20auto%20para%20un%20presupuesto.`}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-pdr-primary px-7 py-3.5 rounded-lg text-white font-display font-extrabold text-sm sm:text-base uppercase tracking-wider flex items-center justify-center gap-2.5 group"
@@ -85,20 +89,6 @@ export const Hero: React.FC = () => {
             </a>
           </div>
 
-          {/* Micro-Social Proof */}
-          <div className="mt-5 pt-4 border-t border-white/15 flex flex-wrap items-center gap-4 text-xs text-sky-200 font-mono">
-            <div className="flex items-center gap-1 text-[#ffd166]">
-              {[...Array(5)].map((_, i) => (
-                <Star key={i} className="w-3.5 h-3.5 fill-current" />
-              ))}
-              <span className="ml-1 text-white font-bold font-sans">4.9 / 5</span>
-            </div>
-            <span className="text-white/40">•</span>
-            <div className="flex items-center gap-1.5">
-              <CheckCircle2 className="w-3.5 h-3.5 text-emerald-300" />
-              <span>Más de 2.000 vehículos reparados en el país</span>
-            </div>
-          </div>
         </div>
       </div>
     </section>

@@ -15,6 +15,9 @@ export const WhatIsPdr: React.FC = () => {
               <div className="relative h-[280px] sm:h-[300px] overflow-hidden">
                 <img
                   src="/images/tecnica-artesanal-pdr.jpg?v=20261128"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
                   alt="Trabajo artesanal PDR con varilla desde el interior y lectura óptica lineal"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                 />
@@ -39,7 +42,7 @@ export const WhatIsPdr: React.FC = () => {
               <ShieldCheck className="w-6 h-6 text-[#ffd166]" />
               <div>
                 <span className="block font-display text-sm font-bold uppercase leading-none">Pintura de Fábrica</span>
-                <span className="text-[10px] text-sky-200 font-mono">100% Intacta y Original</span>
+                <span className="text-[10px] text-sky-200 font-mono">Cuando el daño lo permite</span>
               </div>
             </div>
           </div>
@@ -64,7 +67,7 @@ export const WhatIsPdr: React.FC = () => {
               <p className="font-semibold text-[#123a6b] mb-1 font-display uppercase tracking-wide">
                 El peligro de masillar y repintar en Argentina:
               </p>
-              Cualquier concesionaria o comprador hoy mide la chapa con micrómetro o perito de seguro. Si tu auto fue masillado y repintado, <span className="font-bold text-[#c0272d]">pierde su valor de reventa</span>, además de notar diferencias de color bajo el sol. Con el sacabollos artesanal, la pintura original no se toca y el valor de reventa se mantiene al 100%.
+              El repintado puede alterar el acabado original. La técnica PDR busca conservar la pintura de fábrica cuando el estado del panel lo permite.
             </div>
 
             {/* Side by side comparison */}
@@ -77,19 +80,19 @@ export const WhatIsPdr: React.FC = () => {
                 <ul className="text-xs text-[#334155] space-y-2 font-sans font-medium">
                   <li className="flex items-start gap-1.5">
                     <span className="text-emerald-600 font-bold">✓</span>
-                    <span>Mantiene el barniz y color 100% de fábrica</span>
+                    <span>Busca conservar el barniz y color de fábrica</span>
                   </li>
                   <li className="flex items-start gap-1.5">
                     <span className="text-emerald-600 font-bold">✓</span>
-                    <span>0% de depreciación al vender o asegurar</span>
+                    <span>Busca conservar la pintura original</span>
                   </li>
                   <li className="flex items-start gap-1.5">
                     <span className="text-emerald-600 font-bold">✓</span>
-                    <span>Reparación en 24 a 48 hs (vs 3 semanas de taller)</span>
+                    <span>Plazo estimado según el daño y la disponibilidad</span>
                   </li>
                   <li className="flex items-start gap-1.5">
                     <span className="text-emerald-600 font-bold">✓</span>
-                    <span>Aceptado por todas las aseguradoras del país</span>
+                    <span>Presupuesto para presentar a tu aseguradora</span>
                   </li>
                 </ul>
               </div>

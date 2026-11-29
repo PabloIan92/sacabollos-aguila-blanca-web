@@ -1,3 +1,4 @@
+import { WHATSAPP_URL } from '../contact'
 import React from 'react'
 import { ShieldCheck, Award, FileCode2, Scale, Building, Download, CheckSquare } from 'lucide-react'
 
@@ -110,7 +111,7 @@ export const CorporateCertifications: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row lg:flex-col gap-3 w-full lg:w-auto shrink-0">
             <a
-              href="https://wa.me/5493402483083?text=Hola,%20me%20comunico%20desde%20un%20departamento%20corporativo%20para%20solicitar%20condiciones%20marco%20y%20tarifario%20B2B."
+              href={`${WHATSAPP_URL}?text=Hola,%20me%20comunico%20desde%20un%20departamento%20corporativo%20para%20solicitar%20condiciones%20marco%20y%20tarifario%20B2B.`}
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 rounded-xl bg-[#ffb800] hover:bg-[#ffc933] text-black font-display font-extrabold text-xs uppercase tracking-wider text-center shadow-xl active:scale-95 transition-all"
