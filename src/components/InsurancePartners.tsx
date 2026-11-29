@@ -1,23 +1,9 @@
+import { WHATSAPP_URL } from '../contact'
 import React from 'react'
 import { ShieldCheck, FileCheck, ArrowUpRight, Scale, Award } from 'lucide-react'
 
-const ALL_INSURERS = [
-  { name: 'La Segunda Seguros', note: 'Presupuestos Oficiales Homologados' },
-  { name: 'San Cristóbal', note: 'Inspección y Baremo Aceptado' },
-  { name: 'Federación Patronal', note: 'Gestión Directa de Siniestros' },
-  { name: 'Zurich', note: 'Cobertura Integral de Granizo' },
-  { name: 'Seguros Rivadavia', note: 'Resolución Rápida y Aprobación' },
-  { name: 'La Caja Seguros', note: 'Sin Trámites Complicados' },
-  { name: 'El Norte Seguros', note: 'Presupuesto Digital Homologado' },
-  { name: 'Triunfo Seguros', note: 'Aprobación y Peritaje Rápido' },
-  { name: 'Mercantil Andina', note: 'Gestión Completa de Carpeta' },
-  { name: 'Coop Seguros', note: 'Cobertura Sin Traba Administrativa' },
-  { name: 'Mutual Patronal', note: 'Homologación de Costos Directa' },
-  { name: 'Sancor Seguros', note: 'Atención a Asegurados' },
-  { name: 'Allianz', note: 'Estándar Internacional PDR' },
-  { name: 'Mapfre', note: 'Preservación de Pintura Original' },
-  { name: 'Provincia Seguros', note: 'Trámite Oficial Inmediato' },
-]
+// [VALIDAR con el dueno] Confirmar cualquier mención de aseguradoras antes de publicarla.
+const ALL_INSURERS = ['La Segunda Seguros', 'San Cristóbal', 'Federación Patronal', 'Zurich', 'Seguros Rivadavia', 'La Caja Seguros', 'El Norte Seguros', 'Triunfo Seguros', 'Mercantil Andina', 'Coop Seguros', 'Mutual Patronal', 'Sancor Seguros', 'Allianz', 'Mapfre', 'Provincia Seguros']
 
 export const InsurancePartners: React.FC = () => {
   return (
@@ -32,11 +18,11 @@ export const InsurancePartners: React.FC = () => {
             <span>Gestión y Tramitación de Siniestros</span>
           </div>
           <h2 className="font-display text-3xl sm:text-5xl font-black uppercase tracking-tight text-[#123a6b]">
-            Tu seguro cubre el arreglo.{' '}
+            Consultá la cobertura con tu seguro.{' '}
             <span className="text-[#c0272d]">Nosotros armamos la carpeta completa.</span>
           </h2>
           <p className="mt-4 text-[#475569] text-sm sm:text-base font-sans leading-relaxed">
-            No pierdas tiempo con peritajes incompletos ni formularios confusos. Armamos el <strong>presupuesto oficial digital con fotos periciales en alta resolución</strong> y defendemos la cotización real para que no tengas que pagar nada de tu bolsillo.
+            Realizamos presupuestos para siniestros de seguros con fotografías del daño, para que tu compañía evalúe el caso con información completa.
           </p>
         </div>
 
@@ -47,10 +33,10 @@ export const InsurancePartners: React.FC = () => {
               <FileCheck className="w-6 h-6 text-[#123a6b]" />
             </div>
             <h3 className="font-display text-lg font-bold text-[#1b1d21] uppercase tracking-wide">
-              Presupuesto Oficial Digital
+              Presupuesto Digital Detallado
             </h3>
             <p className="mt-2 text-xs sm:text-sm text-[#64748b] leading-relaxed font-sans">
-              Detalle de cada panel dañado con fotografías bajo luz lineal técnica. Presupuesto listo y aceptado en menos de 2 horas para enviar a tu productor o compañía.
+              Detalle de los paneles dañados con fotografías para presentar a tu productor o compañía.
             </p>
           </div>
 
@@ -62,7 +48,7 @@ export const InsurancePartners: React.FC = () => {
               Derecho de Libre Elección
             </h3>
             <p className="mt-2 text-xs sm:text-sm text-[#64748b] leading-relaxed font-sans">
-              Por ley de pólizas en Argentina, tenés derecho a elegir libremente el taller donde reparar tu vehículo. Protegé la originalidad de fábrica sin que te impongan masillar tu auto.
+              Consultá con tu aseguradora las condiciones de tu póliza y las opciones de taller disponibles.
             </p>
           </div>
 
@@ -74,7 +60,7 @@ export const InsurancePartners: React.FC = () => {
               Defensa y Ampliación de Peritaje
             </h3>
             <p className="mt-2 text-xs sm:text-sm text-[#64748b] leading-relaxed font-sans">
-              ¿El perito no contó todos los impactos del granizo? Confeccionamos la ampliación técnica con respaldo fotográfico para que la aseguradora apruebe el 100% de los daños reales.
+              Podemos documentar daños adicionales con fotografías para que la aseguradora los evalúe.
             </p>
           </div>
         </div>
@@ -83,10 +69,10 @@ export const InsurancePartners: React.FC = () => {
         <div className="p-6 sm:p-8 rounded-2xl bg-[#f1f5f9] border border-[#cbd5e1] relative z-10">
           <div className="flex items-center justify-between flex-wrap gap-2 mb-6">
             <span className="text-xs font-mono uppercase text-[#123a6b] font-bold tracking-wider">
-              Aseguradoras y Compañías Homologadas en Toda la Argentina
+              Compañías de seguros mencionadas con fines informativos
             </span>
             <span className="text-[11px] font-mono text-[#64748b]">
-              Aceptación garantizada
+              Sin convenio ni aprobación implícita
             </span>
           </div>
 
@@ -99,22 +85,19 @@ export const InsurancePartners: React.FC = () => {
                 <div className="flex items-center justify-center gap-1.5 mb-1">
                   <div className="w-2 h-2 rounded-full bg-[#3f7d4f] group-hover:bg-[#123a6b] transition-colors" />
                   <span className="font-display font-bold text-xs uppercase text-[#1b1d21] group-hover:text-[#123a6b] transition-colors leading-tight">
-                    {ins.name}
+                    {ins}
                   </span>
                 </div>
-                <span className="text-[10px] text-[#64748b] font-sans">
-                  {ins.note}
-                </span>
               </div>
             ))}
           </div>
 
           <div className="mt-6 pt-5 border-t border-[#cbd5e1] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
             <span className="text-[#475569] font-sans text-center sm:text-left">
-              ¿Tenés otra compañía aseguradora no listada acá? Trabajamos con <strong>todas las empresas del mercado</strong>.
+              Realizamos presupuestos para presentar a tu aseguradora. La cobertura y aprobación dependen de tu póliza y compañía.
             </span>
             <a
-              href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20tengo%20que%20hacer%20el%20presupuesto%20para%20mi%20seguro%20por%20granizo."
+              href={`${WHATSAPP_URL}?text=Hola%20Águila%20Blanca,%20tengo%20que%20hacer%20el%20presupuesto%20para%20mi%20seguro%20por%20granizo.`}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#123a6b] text-white font-display font-bold uppercase tracking-wider text-xs hover:bg-[#154278] transition-colors shrink-0"

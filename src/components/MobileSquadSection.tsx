@@ -1,3 +1,4 @@
+import { WHATSAPP_URL } from '../contact'
 import React from 'react'
 import { Users, Truck, MapPin, ShieldAlert, Award, Clock, ChevronRight, MessageCircle } from 'lucide-react'
 
@@ -66,10 +67,10 @@ export const MobileSquadSection: React.FC = () => {
                 <div className="p-3.5 rounded-xl bg-white/10 border border-white/15 backdrop-blur-sm">
                   <div className="flex items-center gap-2.5 text-white font-display font-bold text-xs uppercase mb-1">
                     <Award className="w-4 h-4 text-[#ffd166] shrink-0" />
-                    <span>Pintura Original Garantizada</span>
+                    <span>Conservación de pintura cuando es viable</span>
                   </div>
                   <p className="text-[11px] text-sky-100 font-sans">
-                    Cero masilla y cero repintado. El auto mantiene el 100% de su valor comercial.
+                    La técnica busca conservar la pintura original, según el estado de cada panel.
                   </p>
                 </div>
               </div>
@@ -77,7 +78,7 @@ export const MobileSquadSection: React.FC = () => {
               {/* CTAs */}
               <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
                 <a
-                  href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20necesito%20coordinar%20el%20equipo%20para%20una%20zona%20afectada%20por%20granizo."
+                  href={`${WHATSAPP_URL}?text=Hola%20Águila%20Blanca,%20necesito%20coordinar%20el%20equipo%20para%20una%20zona%20afectada%20por%20granizo.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-pdr-primary px-6 py-3.5 rounded-xl text-white font-display font-black text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2"
@@ -99,6 +100,9 @@ export const MobileSquadSection: React.FC = () => {
               <div className="relative rounded-2xl overflow-hidden border-2 border-white/20 shadow-2xl bg-black">
                 <img
                   src="/images/car-workshop.jpg"
+                  width="1200"
+                  height="1500"
+                  loading="lazy"
                   alt="Taller y equipo técnico sacabollos Águila Blanca trabajando sobre vehículo"
                   className="w-full h-[320px] sm:h-[380px] object-cover object-center"
                 />

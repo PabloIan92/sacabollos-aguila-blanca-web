@@ -1,3 +1,4 @@
+import { WHATSAPP_URL } from '../contact'
 import React from 'react'
 import { Building2, Truck, PhoneCall, CheckCheck } from 'lucide-react'
 
@@ -57,7 +58,7 @@ export const B2BSection: React.FC = () => {
 
               <div className="pt-2">
                 <a
-                  href="https://wa.me/5493402483083?text=Hola,%20quisiera%20contactar%20con%20la%20Divisi%C3%B3n%20Flotas/Concesionarias%20de%20%C3%81guila%20Blanca."
+                  href={`${WHATSAPP_URL}?text=Hola,%20quisiera%20contactar%20con%20la%20Divisi%C3%B3n%20Flotas/Concesionarias%20de%20%C3%81guila%20Blanca.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-4 px-6 rounded-xl bg-[#ffb800] hover:bg-[#ffc933] text-black font-display font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl shadow-[#ffb800]/20 transition-all active:scale-95"

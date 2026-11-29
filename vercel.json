@@ -34,11 +34,5 @@
         }
       ]
     }
-  ],
-  "rewrites": [
-    {
-      "source": "/((?!assets|favicon.svg|images|icons.svg).*|$)",
-      "destination": "/index.html"
-    }
   ]
 }

@@ -1,6 +1,7 @@
 import React from 'react'
 import { ShieldCheck, FileCheck } from 'lucide-react'
 
+// [VALIDAR con el dueno] Confirmar la mención de estas compañías antes de publicar.
 const INSURERS = [
   'La Segunda',
   'San Cristóbal',
@@ -26,10 +27,10 @@ export const InsuranceTrustBar: React.FC = () => {
           </div>
           <div>
             <span className="font-display font-bold text-sm uppercase text-[#123a6b] tracking-wider block">
-              Presupuestos Oficiales Homologados
+              Presupuestos para siniestros de seguros
             </span>
             <span className="text-xs text-[#64748b] font-sans">
-              Aceptados por todas las compañías de seguros del país
+              La cobertura y aprobación dependen de cada aseguradora
             </span>
           </div>
         </div>

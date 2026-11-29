@@ -1,3 +1,4 @@
+import { WHATSAPP_URL } from '../contact'
 import React from 'react'
 import { MessageCircle, Clock, MapPin, ShieldCheck, Instagram } from 'lucide-react'
 
@@ -18,7 +19,7 @@ export const ContactSection: React.FC = () => {
             <span className="text-[#ffd166]">Escribinos ahora</span>
           </h2>
           <p className="mt-3 text-sky-100 text-sm sm:text-base font-sans">
-            Envianos una foto o video del daño por WhatsApp y nuestro técnico te responde en el día con el diagnóstico y presupuesto oficial.
+            Envianos una foto o video del daño por WhatsApp para recibir una estimación preliminar sin cargo. El presupuesto definitivo requiere inspección.
           </p>
         </div>
 
@@ -58,10 +59,10 @@ export const ContactSection: React.FC = () => {
             </div>
             <div>
               <strong className="text-white block font-display text-sm uppercase tracking-wider">
-                Presupuesto en el Acto
+                Estimación Preliminar
               </strong>
               <p className="text-xs text-sky-200 mt-0.5">
-                Te confirmamos si es apto para PDR, tiempo estimado y costo.
+                Evaluamos la viabilidad de PDR. El presupuesto definitivo se entrega tras inspección.
               </p>
             </div>
           </div>
@@ -70,7 +71,7 @@ export const ContactSection: React.FC = () => {
         {/* Big Action Button */}
         <div className="text-center mb-12 relative z-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href="https://wa.me/5493402483083?text=Hola%20Águila%20Blanca,%20les%20adjunto%20fotos%20del%20daño%20de%20mi%20auto%20para%20presupuestar."
+            href={`${WHATSAPP_URL}?text=Hola%20Águila%20Blanca,%20les%20adjunto%20fotos%20del%20daño%20de%20mi%20auto%20para%20presupuestar.`}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-pdr-primary inline-flex items-center justify-center gap-3 px-8 py-4.5 rounded-xl text-white font-display font-black text-base sm:text-lg uppercase tracking-wider group w-full sm:w-auto"
@@ -120,7 +121,7 @@ export const ContactSection: React.FC = () => {
             <div>
               <strong className="text-white block font-display text-sm uppercase tracking-wider">Compromiso de Calidad</strong>
               <p className="text-sky-200 mt-1">Acabado artesanal de máxima precisión</p>
-              <p className="text-emerald-300 font-semibold">Garantía de satisfacción y preservación original</p>
+              <p className="text-emerald-300 font-semibold">Garantía escrita sobre el trabajo, según presupuesto</p>
             </div>
           </div>
         </div>

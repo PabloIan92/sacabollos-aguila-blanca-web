@@ -1,3 +1,4 @@
+import { WHATSAPP_URL } from '../contact'
 import React, { useState } from 'react'
 import { Car, MessageCircle, ArrowRight, ShieldCheck, CheckSquare, Square } from 'lucide-react'
 
@@ -65,7 +66,7 @@ Quisiera consultar presupuesto para una reparación artesanal PDR:
 
 📸 Te envío a continuación fotos del daño para que puedan darme un estimado preliminar. ¡Gracias!`
 
-    return `https://wa.me/5493402483083?text=${encodeURIComponent(message)}`
+    return `${WHATSAPP_URL}?text=${encodeURIComponent(message)}`
   }
 
   return (
