@@ -11,10 +11,10 @@ export const Hero: React.FC = () => {
           <img
             src="/images/hilux-pdr-before.jpg"
             alt="Capot de camioneta blanca con abolladuras de granizo bajo la lámpara de desabollado"
-            className="w-full h-full object-cover object-right opacity-30 mix-blend-luminosity"
+            className="w-full h-full object-cover object-right opacity-70"
           />
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent pointer-events-none" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#123a6b] via-[#123a6b]/95 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#123a6b] via-[#123a6b]/90 via-45% to-transparent" />
         </div>
 
         <div className="relative z-10 p-6 sm:p-12 lg:p-16 max-w-3xl">
