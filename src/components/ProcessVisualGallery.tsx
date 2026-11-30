@@ -31,7 +31,7 @@ const PROCESS_ITEMS = [
     title: 'Acabado y Reflejo Espejo',
     tag: 'Control Final de Calidad',
     desc: 'Verificación óptica del panel y del acabado. Buscamos conservar la pintura original cuando el daño lo permite.',
-    image: '/images/pdr-final-inspection-blue-panel.jpg',
+    image: '/images/pdr-final-check-fiat-cronos.jpg',
     badge: 'Control final',
   },
 ]
@@ -67,7 +67,7 @@ export const ProcessVisualGallery: React.FC = () => {
                 alt={item.title}
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
+              <div className={`absolute inset-0 bg-gradient-to-t ${item.step === '04' ? 'from-black/40 via-transparent' : 'from-black/70 via-black/20'} to-transparent`} />
               
               {/* Step Pill */}
               <div className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-[#123a6b] text-white font-mono text-xs font-extrabold uppercase tracking-wider shadow">
