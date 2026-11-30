@@ -6,16 +6,15 @@ export const Hero: React.FC = () => {
     <section className="relative pt-6 pb-10 sm:pt-10 sm:pb-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
       {/* Featured Luxury Hero Box with Gestión App Palette */}
       <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-[#123a6b] via-[#154278] to-[#1c4f8c] border-2 border-[#123a6b] shadow-ficha-lg text-white">
-        {/* Subtle background image featuring iconic Argentine vehicle (Volkswagen Amarok V6) */}
+        {/* Fondo: capot de la camioneta blanca con granizo, bajo la lámpara PDR */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/vw-amarok-v6.jpg"
-            alt="Vehículo con chapa y pintura original de fábrica"
-            className="w-full h-full object-cover object-right opacity-20 mix-blend-luminosity"
+            src="/images/hilux-pdr-before.jpg"
+            alt="Capot de camioneta blanca con abolladuras de granizo bajo la lámpara de desabollado"
+            className="w-full h-full object-cover object-right opacity-70"
           />
-          {/* Subtle reflection light bar evoking PDR inspection lamps */}
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent pointer-events-none" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#123a6b] via-[#123a6b]/95 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#123a6b] via-[#123a6b]/90 via-45% to-transparent" />
         </div>
 
         <div className="relative z-10 p-6 sm:p-12 lg:p-16 max-w-3xl">
