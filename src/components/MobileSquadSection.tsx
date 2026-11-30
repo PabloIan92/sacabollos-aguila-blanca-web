@@ -28,7 +28,7 @@ export const MobileSquadSection: React.FC = () => {
               </h2>
 
               <p className="text-slate-100 text-sm sm:text-base leading-relaxed font-sans font-normal">
-                No importa dónde ocurra la tormenta: contamos con un <strong>equipo profesional de técnicos sacabollos de alta precisión</strong> y equipamiento móvil de última generación. Nos trasladamos e instalamos en cualquier punto del país para reparar flotas, concesionarias y vehículos particulares en tiempo récord.
+                No importa dónde ocurra la tormenta: contamos con un <strong>equipo profesional de técnicos sacabollos de alta precisión</strong> y equipamiento móvil. Nos trasladamos a la zona afectada, previa coordinación y según disponibilidad, para reparar flotas, concesionarias y vehículos particulares.
               </p>
 
               {/* 4 Feature Highlights */}
@@ -39,7 +39,7 @@ export const MobileSquadSection: React.FC = () => {
                     <span>Equipo Multidisciplinario</span>
                   </div>
                   <p className="text-[11px] text-sky-100 font-sans">
-                    Varios técnicos trabajando en simultáneo para entregar lotes enteros en 24 a 48 hs.
+                    Varios técnicos trabajando en simultáneo. El plazo depende de la cantidad de unidades y del daño.
                   </p>
                 </div>
 
@@ -59,17 +59,17 @@ export const MobileSquadSection: React.FC = () => {
                     <span>Emergencias Climáticas</span>
                   </div>
                   <p className="text-[11px] text-sky-100 font-sans">
-                    Respuesta inmediata tras pedradas masivas para evitar colapso de talleres locales.
+                    Atención tras pedradas masivas, previa coordinación y según disponibilidad.
                   </p>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-white/10 border border-white/15 backdrop-blur-sm">
                   <div className="flex items-center gap-2.5 text-white font-display font-bold text-xs uppercase mb-1">
                     <Award className="w-4 h-4 text-[#ffd166] shrink-0" />
-                    <span>Pintura Original Garantizada</span>
+                    <span>Conservación de pintura cuando es viable</span>
                   </div>
                   <p className="text-[11px] text-sky-100 font-sans">
-                    Cero masilla y cero repintado. El auto mantiene el 100% de su valor comercial.
+                    La técnica busca conservar la pintura original, según el estado de cada panel.
                   </p>
                 </div>
               </div>
@@ -89,7 +89,7 @@ export const MobileSquadSection: React.FC = () => {
 
                 <div className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-xs text-sky-200 font-mono">
                   <Clock className="w-4 h-4 text-emerald-400" />
-                  <span>Disponibilidad inmediata para viajar</span>
+                  <span>Previa coordinación y según disponibilidad</span>
                 </div>
               </div>
             </div>
@@ -98,7 +98,7 @@ export const MobileSquadSection: React.FC = () => {
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-2xl overflow-hidden border-2 border-white/20 shadow-2xl bg-black">
                 <img
-                  src="/images/car-workshop.jpg"
+                  src="/images/amarok-pdr-after.jpg"
                   alt="Taller y equipo técnico sacabollos Águila Blanca trabajando sobre vehículo"
                   className="w-full h-[320px] sm:h-[380px] object-cover object-center"
                 />
@@ -112,15 +112,11 @@ export const MobileSquadSection: React.FC = () => {
                     </span>
                   </div>
                   <p className="text-xs font-display uppercase font-bold text-white leading-tight">
-                    Infraestructura móvil completa para atender desde 1 hasta 100+ autos por lote
+                    Equipo móvil para atender una o varias unidades a la vez
                   </p>
                 </div>
               </div>
 
-              {/* Decorative mini pill */}
-              <div className="absolute -top-3 -right-3 px-3 py-1.5 rounded-lg bg-[#c0272d] text-white font-mono text-[10px] font-bold uppercase tracking-wider shadow-lg border border-white/30 hidden sm:block">
-                ⚡ Respuesta en 24 hs
-              </div>
             </div>
           </div>
         </div>

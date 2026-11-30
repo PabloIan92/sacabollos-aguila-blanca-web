@@ -14,8 +14,8 @@ export const WhatIsPdr: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden border-2 border-[#d3d9de] shadow-md group bg-[#123a6b]">
               <div className="relative h-[280px] sm:h-[300px] overflow-hidden">
                 <img
-                  src="/images/tecnica-artesanal-pdr.jpg?v=20261128"
-                  alt="Trabajo artesanal PDR con varilla desde el interior y lectura óptica lineal"
+                  src="/images/pdr-process-lamp.jpg?v=20261129"
+                  alt="Técnico de Sacabollos Águila Blanca trabajando con varilla bajo luz lineal PDR"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#123a6b] to-transparent" />
