@@ -31,7 +31,7 @@ const PROCESS_ITEMS = [
     title: 'Acabado y Reflejo Espejo',
     tag: 'Control Final de Calidad',
     desc: 'Verificación óptica del panel y del acabado. Buscamos conservar la pintura original cuando el daño lo permite.',
-    image: '/images/hilux-pdr-after.jpg',
+    image: '/images/pdr-final-inspection-blue-panel.jpg',
     badge: 'Control final',
   },
 ]
