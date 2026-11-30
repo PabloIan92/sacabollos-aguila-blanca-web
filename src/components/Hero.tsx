@@ -22,7 +22,7 @@ export const Hero: React.FC = () => {
           <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-lg bg-white/10 border border-white/20 backdrop-blur-md text-xs font-mono font-bold uppercase tracking-wider text-sky-100 mb-6 shadow-sm">
             <span className="w-2 h-2 rounded-full bg-emerald-400" />
             <Sparkles className="w-4 h-4 text-[#ffd166]" />
-            <span>Técnica Artesanal PDR • Cero Masilla • Cero Repintado</span>
+            <span>Desabollado sin pintura (PDR) • Cero Masilla • Cero Repintado</span>
           </div>
 
           {/* Heading */}
