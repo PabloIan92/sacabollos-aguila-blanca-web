@@ -11,8 +11,7 @@ const INSURERS = [
   'El Norte',
   'Triunfo',
   'Mercantil Andina',
-  'Coop',
-  'Mutual Patronal',
+  'Coop. Mutual Patronal',
   'Allianz',
 ]
 
