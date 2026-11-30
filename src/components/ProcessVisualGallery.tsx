@@ -23,7 +23,7 @@ const PROCESS_ITEMS = [
     title: 'Tracción Externa por Adhesión',
     tag: 'Zonas sin Acceso Interno',
     desc: 'En parantes o dobles fondos donde no ingresa la varilla, utilizamos chupones y adhesivos estructurales termofusibles de desprendimiento en frío para levantar el golpe limpiamente.',
-    image: '/images/pdr-glue-pulling-tabs.jpg',
+    image: '/images/pdr-pillar-glue-pulling.jpg',
     badge: 'Técnica Complementaria',
   },
   {
