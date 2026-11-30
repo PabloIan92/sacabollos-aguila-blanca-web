@@ -15,7 +15,7 @@ const PROCESS_ITEMS = [
     title: 'Desabollado desde el Interior',
     tag: 'Artesanía de Alta Precisión',
     desc: 'Acceso por detrás del panel mediante varillas de acero templado. Masajeamos la memoria elástica del metal hasta devolverlo a su cota original sin dañar la pintura de fábrica.',
-    image: '/images/pdr-interior-varilla.jpg',
+    image: '/images/pdr-interior-light-corrected.jpg',
     badge: 'Trabajo artesanal',
   },
   {
@@ -23,7 +23,7 @@ const PROCESS_ITEMS = [
     title: 'Tracción Externa por Adhesión',
     tag: 'Zonas sin Acceso Interno',
     desc: 'En parantes o dobles fondos donde no ingresa la varilla, utilizamos chupones y adhesivos estructurales termofusibles de desprendimiento en frío para levantar el golpe limpiamente.',
-    image: '/images/pdr-process-lamp.jpg?v=20261129',
+    image: '/images/pdr-glue-pulling-tabs.jpg',
     badge: 'Técnica Complementaria',
   },
   {
@@ -49,7 +49,7 @@ export const ProcessVisualGallery: React.FC = () => {
           <span className="text-[#c0272d]">Paso a Paso en Taller</span>
         </h2>
         <p className="mt-3 text-[#475569] text-base sm:text-lg font-sans">
-          Mostramos la realidad de nuestro oficio: técnica artesanal meticulosa, instrumental específico y control visual riguroso para devolver la perfección a cada chapa.
+          Así se combinan la técnica artesanal, el instrumental específico y el control visual en cada reparación. Imágenes ilustrativas del proceso.
         </p>
       </div>
 

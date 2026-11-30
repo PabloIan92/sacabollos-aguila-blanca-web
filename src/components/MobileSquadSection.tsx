@@ -98,8 +98,8 @@ export const MobileSquadSection: React.FC = () => {
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-2xl overflow-hidden border-2 border-white/20 shadow-2xl bg-black">
                 <img
-                  src="/images/amarok-pdr-after.jpg"
-                  alt="Taller y equipo técnico sacabollos Águila Blanca trabajando sobre vehículo"
+                  src="/images/amarok-inspection-light-corrected.jpg"
+                  alt="Lámpara de inspección PDR sobre soporte junto a una camioneta"
                   className="w-full h-[320px] sm:h-[380px] object-cover object-center"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0e274a] via-transparent to-transparent" />

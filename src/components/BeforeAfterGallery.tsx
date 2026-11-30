@@ -27,11 +27,11 @@ const GALLERY_CASES: BeforeAfterCase[] = [
     id: 'amarok',
     title: 'Volkswagen Amarok V6',
     vehicle: 'Volkswagen Amarok V6 — Puerta y Nervadura',
-    damage: 'Portazo profundo de estacionamiento sobre el nervio lateral de la chapa.',
-    beforeImg: '/images/amarok-pdr-before.jpg',
-    afterImg: '/images/amarok-pdr-after.jpg',
-    time: '4 horas en el mismo día',
-    locationNote: 'Mismo vehículo: nervadura y reflejo recuperados 100% artesanal conservando la pintura original de fábrica.',
+    damage: 'Ejemplo visual de un golpe de estacionamiento en la puerta.',
+    beforeImg: '/images/amarok-inspection-before-corrected.jpg',
+    afterImg: '/images/amarok-inspection-light-corrected.jpg',
+    time: 'Plazo según evaluación',
+    locationNote: 'Simulación ilustrativa de cómo cambia el reflejo al corregir una abolladura.',
   },
 ]
 
@@ -68,13 +68,13 @@ export const BeforeAfterGallery: React.FC = () => {
       <div className="text-center max-w-3xl mx-auto mb-10">
         <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#123a6b]/10 border border-[#123a6b]/20 text-xs font-mono font-bold uppercase tracking-wider text-[#123a6b] mb-3">
           <Sparkles className="w-3.5 h-3.5 text-[#c0272d]" />
-          <span>Evidencia Real • Mismo Vehículo</span>
+          <span>Comparación Visual • Antes y Después</span>
         </div>
         <h2 className="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-tight text-[#123a6b]">
-          Casos Reales de <span className="text-[#c0272d]">Antes y Después</span>
+          Compará el <span className="text-[#c0272d]">Antes y Después</span>
         </h2>
         <p className="mt-3 text-[#475569] text-base sm:text-lg font-sans">
-          Deslizá el control hacia los lados para comprobar cómo se recupera la chapa del mismo vehículo sin tocar la pintura.
+          Deslizá el control para ver el cambio en la chapa. Las imágenes son ilustrativas del proceso.
         </p>
       </div>
 

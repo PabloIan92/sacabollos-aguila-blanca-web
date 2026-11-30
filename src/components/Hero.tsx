@@ -80,7 +80,7 @@ export const Hero: React.FC = () => {
               href="#galeria"
               className="btn-pdr-secondary px-6 py-3.5 rounded-lg text-white font-display font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 text-center"
             >
-              <span>Ver Antes y Después Real</span>
+              <span>Ver Antes y Después</span>
             </a>
           </div>
 
