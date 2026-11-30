@@ -7,32 +7,32 @@ const PROCESS_ITEMS = [
     title: 'Diagnóstico bajo Panel Óptico',
     tag: 'Inspección de Precisión',
     desc: 'Uso de pantallas de luz lineal graduada que reflejan líneas paralelas sobre la chapa. Cada quiebre en la línea revela la profundidad exacta del impacto sin tocar el vehículo.',
-    image: '/images/pdr-hail-lamp.jpg',
-    badge: 'Lectura Milimétrica',
+    image: '/images/hilux-pdr-before.jpg',
+    badge: 'Inspección con luz lineal',
   },
   {
     step: '02',
     title: 'Desabollado desde el Interior',
     tag: 'Artesanía de Alta Precisión',
     desc: 'Acceso por detrás del panel mediante varillas de acero templado. Masajeamos la memoria elástica del metal hasta devolverlo a su cota original sin dañar la pintura de fábrica.',
-    image: '/images/tecnica-artesanal-pdr.jpg?v=20261128',
-    badge: '100% Sin Masilla',
+    image: '/images/pdr-interior-varilla.jpg',
+    badge: 'Trabajo artesanal',
   },
   {
     step: '03',
     title: 'Tracción Externa por Adhesión',
     tag: 'Zonas sin Acceso Interno',
     desc: 'En parantes o dobles fondos donde no ingresa la varilla, utilizamos chupones y adhesivos estructurales termofusibles de desprendimiento en frío para levantar el golpe limpiamente.',
-    image: '/images/pdr-process-lamp.jpg',
+    image: '/images/pdr-process-lamp.jpg?v=20261129',
     badge: 'Técnica Complementaria',
   },
   {
     step: '04',
     title: 'Acabado y Reflejo Espejo',
     tag: 'Control Final de Calidad',
-    desc: 'Verificación óptica rasante 360°. El vehículo conserva el 100% de su barniz original de fábrica, sin diferencias de tonalidad ni riesgos de pérdida de valor de reventa.',
-    image: '/images/luxury-finish.jpg',
-    badge: 'Pintura Original Intacta',
+    desc: 'Verificación óptica del panel y del acabado. Buscamos conservar la pintura original cuando el daño lo permite.',
+    image: '/images/hilux-pdr-after.jpg',
+    badge: 'Control final',
   },
 ]
 
@@ -99,7 +99,7 @@ export const ProcessVisualGallery: React.FC = () => {
 
               <div className="mt-4 pt-3 border-t border-[#e2e8f0] flex items-center gap-1.5 text-[11px] font-mono font-semibold text-[#123a6b]">
                 <CheckCircle className="w-3.5 h-3.5 text-[#3f7d4f]" />
-                <span>100% Garantizado</span>
+                <span>Garantía escrita según presupuesto</span>
               </div>
             </div>
           </div>
